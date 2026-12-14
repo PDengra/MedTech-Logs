@@ -1,0 +1,9 @@
+2026-12-01 09:00:00 [INFO] Application initialized in laboratory mode
+2026-12-01 09:02:00 [WARNING] CPU temperature high: 76 C
+2026-12-01 09:03:00 [WARNING] CPU temperature high: 79 C
+2026-12-01 09:04:00 [ERROR] Network connection timeout: 1000 ms
+2026-12-01 09:05:00 [ERROR] Network connection timeout: 2000 ms
+2026-12-01 09:06:00 [WARNING] Disk usage high: 88 percent
+2026-12-01 09:07:00 [WARNING] Disk usage high: 91 percent
+2026-12-01 09:08:00 [INFO] Service restarted in simulated environment
+2026-12-01 09:09:00 [DEBUG] Diagnostic cycle complete
