@@ -1,0 +1,9 @@
+2026-12-01T10:00:00Z INFO Controller initialized in simulation
+2026-12-01T10:01:00Z ERROR Sensor connection timeout: 500 ms
+2026-12-01T10:02:00Z ERROR Sensor connection timeout: 750 ms
+2026-12-01T10:03:00Z CRITICAL Power supply undervoltage detected: 10.8 V
+2026-12-01T10:04:00Z CRITICAL Power supply undervoltage detected: 10.5 V
+2026-12-01T10:05:00Z WARN Sensor acquisition rejected: code E104
+2026-12-01T10:06:00Z WARN Sensor acquisition rejected: code E104
+{"timestamp":"2026-12-01T10:07:00Z","level":"INFO","message":"Simulation finished"}
+Unstructured test line without timestamp
